@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ar">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="myFirstWebsite.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>"
+    />
+    <title data-i18n="pageTitle">موقعي الأول | myFirstWebsite</title>
+  </head>
+  <body>
+    <header>
+      <span class="site-logo">💻</span>
+      <h1 data-i18n="siteTitle">موقع المبرمج الأول</h1>
+      <button id="btn-en" type="button">English</button>
+      <button id="btn-ar" type="button">العربية</button>
+      <nav class="dropdown" aria-label="تصفح المحتويات">
+        <button
+          id="dropdown-toggle"
+          type="button"
+          aria-haspopup="true"
+          aria-expanded="false"
+          data-i18n="browseContents"
+        >
+          تصفح المحتويات ▼
+        </button>
+        <div class="dropdown-content">
+          <a href="#all" data-i18n="navAll">عرض الكل</a>
+          <a href="#part1" data-i18n="navSkills">مهاراتي التقنية</a>
+          <a href="#part2" data-i18n="navGoals">أهدافي البرمجية</a>
+          <a href="#part3" data-i18n="navAspirations">تطلعاتي المستقبلية</a>
+        </div>
+      </nav>
+    </header>
+    <h2 style="text-align: center" data-i18n="siteSubtitle">
+      موقع المبرمج الأول
+    </h2>
+
+    <div class="main-container">
+      <!--قائمة جانبية-->
+      <aside class="sidebar card">
+        <h2 data-i18n="myPathTitle">طريقي</h2>
+        <ul>
+          <li data-i18n="pathHtml">تعلم HTML ✅</li>
+          <li data-i18n="pathCss">تعلم CSS ⏳</li>
+          <li data-i18n="pathJs">تعلم JS 📅</li>
+          <li data-i18n="pathCpp">تعلم C++</li>
+          <li data-i18n="pathPhp">تعلم Php</li>
+          <li data-i18n="pathSql">تعلم Sql</li>
+          <li data-i18n="pathJava">تعلم Java</li>
+          <li data-i18n="pathReact">تعلم React.js</li>
+          <li data-i18n="pathVue">تعلم Vue.js</li>
+        </ul>
+      </aside>
+
+      <main class="main-content card">
+        <h2 data-i18n="welcomeTitle">مرحباً بكم في موقعي!</h2>
+        <p data-i18n="welcomeP1">
+          أنا مبرمج طموح، وهذا هو مكاني الخاص لمشاركة رحلتي في عالم الويب.
+        </p>
+        <p data-i18n="welcomeP2">
+          يمكنك هنا رؤية أهدافي وتطلعاتي التي أعمل عليها يومياً.
+        </p>
+      </main>
+      <!--قائمة يسارية-->
+      <section class="links card">
+        <h2 data-i18n="linksTitle">روابط</h2>
+        <a href="https://github.com/Mhdkh2004vivoy02"
+          ><img
+            src="https://www.svgrepo.com/show/445786/github.svg"
+            alt="GitHub"
+            class="git"
+          />GitHub</a
+        >
+        <a href="https://www.facebook.com/profile.php?id=615851526968019"
+          ><img
+            src="https://freepnglogo.com/images/all_img/facebook-logo.png"
+            alt="Facebook"
+          />Facebook</a
+        >
+        <a href="https://www.instagram.com/mhdkh2004"
+          ><img
+            src="https://i.pinimg.com/originals/6a/39/8e/6a398e2bffd61024b7fa8c6eaf6a4e62.png"
+            alt="instagram"
+          />Instagram</a
+        >
+      </section>
+
+      <section class="card detail-card" data-detail="part1">
+        <h2 id="part1" class="part1" data-i18n="skillsTitle">
+          مهاراتي التقنية
+        </h2>
+        <ul>
+          <li data-i18n="skillsLi1">
+            <strong>أتقن حالياً:</strong> HTML5 (بناء هيكل المواقع).
+          </li>
+          <li data-i18n="skillsLi2">
+            <strong>في طور التعلم:</strong> CSS3 (لتنسيق الألوان والتصميم) و
+            JavaScript (للتفاعل).
+          </li>
+          <li data-i18n="skillsLi4">C++ لتصميم البرامج المكتبية والمحمولة.</li>
+          <li data-i18n="skillsLi5">
+            PHP و SQL لتصميم قواعد بيانات المواقع والتطبيقات.
+          </li>
+          <li data-i18n="skillsLi6">Java لتطوير تطبيقات الأجهزة المحمولة.</li>
+          <li data-i18n="skillsLi7">React و Vue لتعلم أطر عمل JavaScript.</li>
+          <li data-i18n="skillsLi3">
+            <strong>أدوات أستخدمها:</strong> VS Code، نظام Git، ومنصة GitHub.
+          </li>
+          <li data-i18n="skillsLi8">Cursor AI Editor.</li>
+        </ul>
+      </section>
+
+      <section class="card detail-card" data-detail="part2">
+        <h2 id="part2" class="part2" data-i18n="goalsTitle">أهدافي البرمجية</h2>
+        <p data-i18n="goalsIntro">
+          بصفتي مبرمجاً في بداية الطريق، أضع أمامي الأهداف التالية:
+        </p>
+        <ul>
+          <li data-i18n="goalsLi1">
+            تحويل هذا الموقع إلى معرض أعمال (Portfolio) متكامل.
+          </li>
+          <li data-i18n="goalsLi2">
+            بناء 5 مشاريع برمجية صغيرة قبل نهاية العام لتطوير مهاراتي.
+          </li>
+          <li data-i18n="goalsLi3">
+            فهم أعمق لكيفية بناء مواقع "متجاوبة" تعمل على كافة الشاشات.
+          </li>
+          <li data-i18n="goalsLi4">
+            إنشاء تطبيقات مكتبية ومحمولة و مستقبلاً تطبيقات الذكاء الاصطناعي.
+          </li>
+          <li data-i18n="goalsLi5">
+            احتراف مجال البرمجة من خلال المواقع و التطبيقات.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card detail-card" data-detail="part3">
+        <h2 id="part3" class="part3" data-i18n="aspirationsTitle">
+          🌟 تطلعاتي المستقبلية
+        </h2>
+        <p data-i18n="aspirationsP1">
+          أطمح لأن أكون
+          <strong>مطور واجهات أمامية (Frontend Developer)</strong> محترف، وأسعى
+          للمساهمة في مشاريع برمجية مفتوحة المصدر (Open Source) تخدم المجتمع
+          التقني العربي.
+        </p>
+        <p data-i18n="aspirationsP2">
+          أحتاج لبعض الوقت لأثبت مكاني في عالم البرمجة وأخطو خُطا المبرمجين
+          الكبار.
+        </p>
+        <p data-i18n="aspirationsP3">
+          أريد دعمكم في توجيهي لكتابة الكود الصحيح حتى الاحتراف دون الاستعانة
+          بالـ AI قدر الإمكان.
+        </p>
+      </section>
+
+      <section class="card" style="text-align: center">
+        <p data-i18n="quote">
+          <em>"بدأت بالبرمجة لأصنع حلاً، وسأستمر لأترك أثراً."</em>
+        </p>
+        <p data-i18n="quote2">
+          <em>"طالما أنا على الطريق فحتماً سأصل مهما طال الزمن."</em>
+        </p>
+        <p data-i18n="quote3">
+          <em>"طالما سرت في هذا الطريق سأكمل فيه للنهاية."</em>
+        </p>
+      </section>
+    </div>
+    <footer>
+      <p data-i18n="copyright">حقوق الطبع محفوظة لصالح الناشر &copy; 2026</p>
+      <div class="footer-links">
+        <a
+          href="https://wa.me/+963958780493"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img
+            src="https://static.vecteezy.com/system/resources/previews/016/716/480/original/whatsapp-icon-free-png.png"
+            alt="WhatsApp"
+          /><span data-i18n="whatsapp">واتساب</span></a
+        >
+        <a class="phone-link" href="tel:+963981412902">+963981412902</a>
+      </div>
+    </footer>
+    <script src="myFirstWebsite.js"></script>
+  </body>
+</html>
